@@ -31,9 +31,9 @@ Android SDK. In order to achieve that you should enter:
 ## GitHub Pages
 
 The GitHub Actions workflow builds and deploys the site to
-https://marek-bauer.github.io/Sudoku-Web/. In the repository settings, set
+https://marek-bauer.github.io/sudoku/. In the repository settings, set
 **Pages → Build and deployment → Source** to **GitHub Actions**.
 
-The Pages build uses the `/Sudoku-Web/` base path. To build it locally, first
+The Pages build uses the `/sudoku/` base path. To build it locally, first
 run `wasm-pack build --target=web` from the `wasm/` directory, then run
 `npm install` and `npm run build-pages` from the repository root.

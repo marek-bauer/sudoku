@@ -23,7 +23,7 @@
     "build-purs": "spago build",
     "build-js": "spago build && parcel build ./dev/index.html --dist-dir=./www",
     "build-all": "cd wasm && wasm-pack build --target=web && cd .. && spago build && parcel build ./dev/index.html --dist-dir=./www",
-    "build-pages": "npm run build-purs && parcel build ./dev/index.html --dist-dir=./www --public-url=/Sudoku-Web/",
+    "build-pages": "npm run build-purs && parcel build ./dev/index.html --dist-dir=./www --public-url=/sudoku/",
     "test": "spago test && cd wasm && wasm-pack test",
     "serve": "parcel ./dev/index.html --open",
     "add-android": "cordova platform add android",
