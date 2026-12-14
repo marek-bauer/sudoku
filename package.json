@@ -15,6 +15,9 @@
     "spago": "^0.93.18",
     "wasm-pack": "^0.12.1"
   },
+  "overrides": {
+    "@mischnic/json-sourcemap": "0.1.0"
+  },
   "scripts": {
     "build-wasm": "cd wasm && wasm-pack build --target=web",
     "build-purs": "spago build",
